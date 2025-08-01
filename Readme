@@ -1,0 +1,64 @@
+# AuraMart 🛒
+
+**AuraMart** is a clean and responsive **Login and Registration UI** built using **HTML** and **CSS**, designed as part of my first web development project on **28-01-2025**.
+
+This project helped me understand the foundational aspects of front-end development, including layout structuring, CSS animations, responsive design, and UI transitions.
+
+---
+
+
+## 🛠️ Technologies Used
+
+- **HTML5**
+- **CSS3**
+- **Boxicons** (for icons)
+- **Responsive Design**
+- **CSS Animations & Transitions**
+
+---
+
+## ✨ Features
+
+- Modern and clean UI for login and registration
+- Smooth transitions between Sign In and Sign Up
+- Responsive layout for different screen sizes
+- Interactive form inputs with animated labels
+- Social media icon placeholders
+
+---
+
+## 📅 Project Info
+
+- **Project Name**: AuraMart
+- **Date Created**: 28-01-2025
+- **Type**: Front-end UI Design (Static)
+- **Status**: Completed
+
+---
+
+## 🙌 Acknowledgements
+
+A heartfelt thanks to:
+
+ 
+- **Luminar Technolab** – for providing a great learning environment and mentorship  
+
+---
+
+## 💡 Future Plans
+
+- Integrate with a backend (Django or Node.js)
+- Add form validation and user authentication
+- Connect to a real database for storing user info
+
+---
+
+## 📬 Contact
+
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/akhil-karunan)  
+Or email me: `akhilkarunan0@gmail.com`
+
+---
+
+
+
